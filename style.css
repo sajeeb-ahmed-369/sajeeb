@@ -1,0 +1,94 @@
+
+/* element select */
+body{
+    background-image: url(image/wp1904060.jpg);
+}
+p{
+    color: rgb(14, 100, 230);
+}
+
+img{
+    width: 100px;
+    border-radius: 50%;
+    border: 3px solid rgb(129, 125, 125);
+}
+
+a{
+    text-decoration: none;
+}
+a:hover{
+    background-color: #d174cc;
+    color: #1f5d81;
+}
+
+/* class selactor  */
+
+.highlight{
+    color: red;
+}
+.myBtn{
+    display: inline-block;
+    background-color: #1f5d81;
+    color: antiquewhite;
+    text-transform: capitalize;
+    font-size: 09px;
+    padding: 7px 13px;
+    border-radius: 1px;
+}
+/* 
+id selactor  */
+#main{
+    border: 1px solid gray;
+}
+
+/* group selactor  */
+
+h1,h3,h4, p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+.container{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+  
+}
+.box{
+    height: 250px;
+    width: 200px;
+    padding: 10px;
+    border: 2px solid rgb(156, 156, 199);
+    background-color: #f0f0f0;
+    align-items: center;
+    text-align: center;
+}
+
+.profile-card {
+  width: 250px;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  text-align: center;
+  box-shadow: 2px 2px 10px rgba(0,0,0,0.1);
+}
+.profile-img {
+  width: 100px;
+  border-radius: 50%;
+}
+button {
+  padding: 10px 20px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.bgPicture{
+    height: 300px;
+    width: 450px;
+  
+    background-image: url(image/a13789d47818c18e3aaa332d0cd327a0.jpg);
+    opacity: 1;
+}
